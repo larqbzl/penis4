@@ -1,0 +1,11 @@
+{
+  "stage": 4,
+  "status": "done",
+  "error": null,
+  "result": {
+    "pauses_compressed": 6,
+    "original_duration_sec": 26.146,
+    "final_duration_sec": 23.495
+  },
+  "updated_at": 1783783789.9820843
+}

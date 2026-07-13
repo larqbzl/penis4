@@ -1,0 +1,12 @@
+{
+  "stage": 7,
+  "status": "done",
+  "error": null,
+  "result": {
+    "image_count": 11,
+    "retried_count": 0,
+    "placeholder_count": 11,
+    "fallback_mode": true
+  },
+  "updated_at": 1783783795.0635197
+}
